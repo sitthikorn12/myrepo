@@ -17,8 +17,8 @@ function UpcomingAssignments() {
         </div>
 
         <div className="upcoming-card">
-          <h3>Cloud Deployment</h3>
-          <p>Cloud Programming</p>
+          <h3>Sitthikorn Deployment</h3>
+          <p>Sitthikorn Programming</p>
           <span>Due: 3 Dec 2026</span>
         </div>
       </div>
